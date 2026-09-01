@@ -113,7 +113,7 @@ Live Tracking
 
 ## 🔗 Prototype Link
 
-👉 Add your Figma Prototype Link Here
+👉 Figma Prototype Link Here
 
 ---https://www.figma.com/make/BZVMPQsqu0YLc2HR56WZSO/Food-Delivery-Mobile-App?t=e2E9DhAd2wXFCmna-20&fullscreen=1
 
